@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>3D Portfolyo • Telegram Mini App</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 3D WebGL Fon -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Yorug'lik nurlari (Ambient Glow) -->
+  <div class="ambient-orb orb-1"></div>
+  <div class="ambient-orb orb-2"></div>
+
+  <!-- Asosiy Konteyner -->
+  <main class="app-shell">
+    <!-- 3D Profil Kartasi -->
+    <header class="hero-card glass-3d" data-tilt>
+      <div class="hero-top">
+        <div class="avatar-ring">
+          <div class="avatar-inner" id="profile-avatar">IT</div>
+        </div>
+        <div class="hero-info">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span id="profile-badge">Buyurtmalar uchun ochiq</span>
+          </div>
+          <h1 id="profile-name">Sizning Ismingiz</h1>
+          <p class="role-text" id="profile-role">Informatika • Web Dasturchi</p>
+        </div>
+      </div>
+      <p class="bio-text" id="profile-bio"></p>
+      <div class="hero-actions">
+        <button class="btn-primary-3d" id="btn-open-channel">
+          <span>📢 Portfolyo Kanal</span>
+        </button>
+        <button class="btn-glass-3d" id="btn-contact-me">
+          <span>💬 Bog'lanish</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Bo'limlar (Tab Content) -->
+    <section id="tab-projects" class="tab-panel active">
+      <div class="section-header">
+        <h2>🚀 Yaratgan Loyihalarim</h2>
+        <span class="count-chip">5 ta</span>
+      </div>
+      <div class="projects-grid" id="projects-list"></div>
+    </section>
+
+    <section id="tab-education" class="tab-panel">
+      <div class="section-header">
+        <h2>🎓 To'garak & Taqdimotlar</h2>
+        <span class="count-chip">4 bo'lim</span>
+      </div>
+      <div class="edu-grid" id="education-list"></div>
+    </section>
+
+    <section id="tab-voting" class="tab-panel">
+      <div class="section-header">
+        <h2>🗳 Ovoz Yig'ish Xizmati</h2>
+        <span class="halal-chip">✅ 100% Halol</span>
+      </div>
+
+      <div class="voting-card glass-3d" data-tilt>
+        <h3 id="voting-title">Halol Ovoz Yig'ib Berish</h3>
+        <p class="voting-desc" id="voting-desc"></p>
+
+        <div class="halal-notice">
+          <div class="halal-icon">🛡️</div>
+          <div>
+            <strong id="voting-rule-title"></strong>
+            <p id="voting-rule-text"></p>
+          </div>
+        </div>
+
+        <div class="order-builder">
+          <label class="field-label">Yo'nalishni tanlang:</label>
+          <div class="category-pills" id="voting-categories"></div>
+
+          <label class="field-label" for="vote-count">Taxminiy ovoz soni:</label>
+          <div class="vote-presets">
+            <button type="button" class="preset-btn active" data-count="50">50 ta</button>
+            <button type="button" class="preset-btn" data-count="100">100 ta</button>
+            <button type="button" class="preset-btn" data-count="500">500 ta</button>
+            <button type="button" class="preset-btn" data-count="1000+">1000+</button>
+          </div>
+
+          <button class="btn-primary-3d full-width" id="btn-order-vote">
+            <span>📩 Telegram orqali buyurtma berish</span>
+          </button>
+          <button class="btn-glass-3d full-width" id="btn-vote-results" style="margin-top: 10px;">
+            <span>📊 Bajarilgan ishlar (#natijalar)</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pastki suzuvchi 3D Navigatsiya (Floating Dock) -->
+  <nav class="bottom-dock">
+    <button class="dock-item active" data-target="tab-projects">
+      <span class="dock-icon">💻</span>
+      <span class="dock-label">Loyihalar</span>
+    </button>
+    <button class="dock-item" data-target="tab-education">
+      <span class="dock-icon">🎓</span>
+      <span class="dock-label">Ta'lim</span>
+    </button>
+    <button class="dock-item" data-target="tab-voting">
+      <span class="dock-icon">🗳</span>
+      <span class="dock-label">Ovoz</span>
+    </button>
+  </nav>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

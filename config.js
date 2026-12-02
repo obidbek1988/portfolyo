@@ -73,11 +73,27 @@ const PORTFOLIO_CONFIG = {
   education: [
     {
       icon: "🎓",
-      title: "O'quvchilar To'garagi & Asosiy Kanal",
-      subtitle: "Dars jarayonlari, AI loyihalar va IT yangiliklari (@informatika_proo)",
+      title: "O'quvchilar To'garagi Kanali",
+      subtitle: "Kelajak IT to'garagi loyihalari va o'quvchilar natijalari (@kelajakittogarakloyiha)",
       buttonText: "Kanalga kirish",
-      url: "https://t.me/informatika_proo",
+      url: "https://t.me/kelajakittogarakloyiha",
       accent: "#38bdf8"
+    },
+    {
+      icon: "💬",
+      title: "O'quvchilar To'garagi Guruhi",
+      subtitle: "Savol-javob, muhokama va dars jarayonlari (@kelajakittogarak)",
+      buttonText: "Guruhga qo'shilish",
+      url: "https://t.me/kelajakittogarak",
+      accent: "#10b981"
+    },
+    {
+      icon: "📚",
+      title: "Darslik va Loyihalar Kanalim",
+      subtitle: "Foydali darsliklar, qo'llanmalar va shaxsiy loyihalar (@obidbek24)",
+      buttonText: "Kanalga kirish",
+      url: "https://t.me/obidbek24",
+      accent: "#818cf8"
     },
     {
       icon: "▶️",
@@ -100,7 +116,7 @@ const PORTFOLIO_CONFIG = {
       title: "To'garak Informatika Taqdimotlari",
       subtitle: "To'garak mashg'ulotlari uchun amaliy va qiziqarli taqdimotlar",
       buttonText: "Taqdimotlarni olish",
-      url: "https://t.me/informatika_proo",
+      url: "https://t.me/kelajakittogarakloyiha",
       accent: "#f59e0b"
     }
   ],

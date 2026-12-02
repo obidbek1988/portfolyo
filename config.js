@@ -73,15 +73,15 @@ const PORTFOLIO_CONFIG = {
   education: [
     {
       icon: "🎓",
-      title: "O'quvchilar To'garagi Kanali",
-      subtitle: "Kelajak IT to'garagi loyihalari va o'quvchilar natijalari (@kelajakittogarakloyiha)",
+      title: "Kelajak IT To'garagi Kanali",
+      subtitle: "O'quvchilar loyihalari, darslar va natijalar (@kelajakittogarakloyiha)",
       buttonText: "Kanalga kirish",
       url: "https://t.me/kelajakittogarakloyiha",
       accent: "#38bdf8"
     },
     {
       icon: "💬",
-      title: "O'quvchilar To'garagi Guruhi",
+      title: "Kelajak IT To'garagi Guruhi",
       subtitle: "Savol-javob, muhokama va dars jarayonlari (@kelajakittogarak)",
       buttonText: "Guruhga qo'shilish",
       url: "https://t.me/kelajakittogarak",

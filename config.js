@@ -15,10 +15,19 @@ const PORTFOLIO_CONFIG = {
     bio: "AI loyihalar, ta'lim botlari, informatika taqdimotlari va halol ovoz yig'ish xizmati."
   },
 
-  // 2. Yaratgan 5 ta mashhur loyihangiz
+  // 2. Yaratgan mashhur loyihalaringiz (6 ta)
   projects: [
     {
       id: 1,
+      title: "Sino Robot (Jarayonda)",
+      description: "Sun'iy intellekt va robototexnika bo'yicha innovatsion loyiha. Yaratuvchilar: Boxodir Karimov, Sherzod Karimov (Hashim School direktori) va Obidjon Qobilov (AI innovator).",
+      image: "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=800&q=80",
+      url: "",
+      btnLabel: "⏳ Jarayonda (Tez kunda)",
+      tags: ["Jarayonda", "AI Innovatsiya", "Robototexnika"]
+    },
+    {
+      id: 2,
       title: "5 Million Prompter Agent",
       description: "Sun'iy intellekt va prompt muhandisligi bo'yicha aqlli Telegram yordamchi bot.",
       image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=80",
@@ -105,18 +114,18 @@ const PORTFOLIO_CONFIG = {
     },
     {
       icon: "📊",
-      title: "Yillik Informatika Taqdimotlari",
-      subtitle: "Maktab dasturi asosida tayyorlangan to'liq yillik slaydlar to'plami",
-      buttonText: "Taqdimotlarni olish",
-      url: "https://t.me/informatika_proo",
+      title: "5–11 Sinf Informatika: Yillik Reja & Taqdimotlar",
+      subtitle: "Maktab dasturi asosida 5–11 sinflar uchun yillik reja va taqdimotlar",
+      buttonText: "Saytda ochish",
+      url: "https://navoiy-ai.uz/yillik-reja",
       accent: "#a855f7"
     },
     {
       icon: "💡",
-      title: "To'garak Informatika Taqdimotlari",
-      subtitle: "To'garak mashg'ulotlari uchun amaliy va qiziqarli taqdimotlar",
-      buttonText: "Taqdimotlarni olish",
-      url: "https://t.me/kelajakittogarakloyiha",
+      title: "Kelajak IT To'garagi: Reja, Taqdimot & Davomat",
+      subtitle: "To'garak rejasi, amaliy taqdimotlar va elektron davomat tizimi",
+      buttonText: "Saytda ochish",
+      url: "https://navoiy-ai.uz/togarak",
       accent: "#f59e0b"
     }
   ],

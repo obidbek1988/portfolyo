@@ -21,7 +21,7 @@ const PORTFOLIO_CONFIG = {
       id: 1,
       title: "Sino Robot (Jarayonda)",
       description: "Sun'iy intellekt va robototexnika bo'yicha innovatsion loyiha. Yaratuvchilar: Boxodir Karimov, Sherzod Karimov (Hashim School direktori) va Obidjon Qobilov (AI innovator).",
-      image: "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=800&q=80",
+      image: "sino_robot.jpg",
       url: "",
       btnLabel: "⏳ Jarayonda (Tez kunda)",
       tags: ["Jarayonda", "AI Innovatsiya", "Robototexnika"]
